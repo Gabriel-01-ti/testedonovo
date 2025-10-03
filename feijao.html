@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Feijão 🌱 - Diagnóstico Agrícola</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+     .container p {
+    margin-bottom: 20px;}
+  .doenca {
+    background: #f1f8e9;
+    border-left: 6px solid #2e7d32;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+  }
+  .doenca img {
+    width: 90%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    display: block;
+    border: 5px solid #1b5e20;
+  }
+  @media (max-width: 768px) {
+    .doenca img { height: 220px; }
+  }
+  @media (max-width: 480px) {
+    .doenca img { height: 180px; }
+  }
+  .doenca h3 { margin-top: 0; color: #2e7d32; }
+  .container { max-width: 900px; margin: 0 auto; padding: 15px; }
+  h1 { text-align: center; margin-bottom: 20px; color: #2e7d32; }
+
+
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Feijão 🌱</h1>
+    <p>Principais doenças do feijão, com fotos ilustrativas e informações de ocorrência, sintomas e prevenção.</p>
+
+    <!-- Doença 1 -->
+    <div class="doenca">
+      <img src="imagens/antracnose.jpg" alt="Antracnose">
+      <h3>Antracnose (<i>Colletotrichum lindemuthianum</i>)</h3>
+      <p><strong>Por que acontece:</strong> Alta umidade, temperaturas amenas (20–28 °C), restos culturais infectados ou alta densidade de plantas.</p>
+      <p><strong>O que é:</strong> Doença fúngica que afeta folhas, vagens e sementes, reduzindo produtividade.</p>
+      <p><strong>Sintomas:</strong> Manchas escuras deprimidas nas folhas, vagens e caules; necrose generalizada; queda precoce de folhas; sementes com manchas negras.</p>
+      <p><strong>Solução e prevenção:</strong> Sementes certificadas e tratadas, rotação de culturas, variedades resistentes, fungicidas foliares preventivos ou curativos.</p>
+    </div>
+
+    <!-- Doença 2 -->
+    <div class="doenca">
+      <img src="imagens/ferrugem-feijao.jpg" alt="Ferrugem">
+      <h3>Ferrugem (<i>Uromyces appendiculatus</i>)</h3>
+      <p><strong>Por que acontece:</strong> Clima úmido, temperaturas 18–25 °C, presença de restos culturais e plantas voluntárias.</p>
+      <p><strong>O que é:</strong> Doença causada por fungo que reduz área foliar e produtividade.</p>
+      <p><strong>Sintomas:</strong> Pústulas arredondadas marrom-avermelhadas na face inferior das folhas; murcha e queda foliar intensa.</p>
+      <p><strong>Solução e prevenção:</strong> Cultivares resistentes, eliminação de plantas voluntárias e restos culturais, fungicidas sistêmicos em alta pressão.</p>
+    </div>
+
+    <!-- Doença 3 -->
+    <div class="doenca">
+      <img src="imagens/mildio-feijao.jpg" alt="Míldio">
+      <h3>Míldio (<i>Phytophthora phaseoli</i>)</h3>
+      <p><strong>Por que acontece:</strong> Excesso de umidade, baixa ventilação; patógeno presente no solo e sementes infectadas.</p>
+      <p><strong>O que é:</strong> Doença fúngica que provoca necrose foliar e compromete o desenvolvimento.</p>
+      <p><strong>Sintomas:</strong> Manchas aquosas em folhas jovens; necrose marrom; plantas podem tombar e morrer.</p>
+      <p><strong>Solução e prevenção:</strong> Evitar encharcamento, uso de sementes sadias, fungicidas preventivos, manejo adequado do solo.</p>
+    </div>
+
+    <!-- Doença 4 -->
+    <div class="doenca">
+      <img src="imagens/mancha-angular.jpg" alt="Mancha-angular">
+      <h3>Mancha-angular (<i>Phaeoisariopsis griseola</i>)</h3>
+      <p><strong>Por que acontece:</strong> Temperaturas amenas, alta umidade e restos culturais infectados.</p>
+      <p><strong>O que é:</strong> Doença foliar com manchas angulares que comprometem fotossíntese.</p>
+      <p><strong>Sintomas:</strong> Lesões angulares entre nervuras, inicialmente cloróticas, depois marrons; necrose extensa; queda foliar.</p>
+      <p><strong>Solução e prevenção:</strong> Rotação de culturas, sementes sadias, variedades resistentes, fungicidas foliares preventivos.</p>
+    </div>
+
+    <!-- Doença 5 -->
+    <div class="doenca">
+      <img src="imagens/oidio-feijao.jpg" alt="Oídio">
+      <h3>Oídio (<i>Erysiphe polygoni</i>)</h3>
+      <p><strong>Por que acontece:</strong> Clima seco e ameno, alta densidade de plantas, ventilação deficiente.</p>
+      <p><strong>O que é:</strong> Doença superficial afetando folhas, hastes e vagens.</p>
+      <p><strong>Sintomas:</strong> Pó branco ou cinza na superfície, necrose e redução da fotossíntese.</p>
+      <p><strong>Solução e prevenção:</strong> Boa ventilação, espaçamento adequado, cultivares resistentes, fungicidas específicos.</p>
+    </div>
+
+    <!-- Doença 6 -->
+    <div class="doenca">
+      <img src="imagens/fusariose-feijao.jpg" alt="Murcha de Fusarium">
+      <h3>Murcha de Fusarium (<i>Fusarium oxysporum f.sp. phaseoli</i>)</h3>
+      <p><strong>Por que acontece:</strong> Solos infestados, estresse hídrico.</p>
+      <p><strong>O que é:</strong> Doença vascular que bloqueia vasos condutores, provocando murcha gradual.</p>
+      <p><strong>Sintomas:</strong> Amarelecimento e murcha progressiva das folhas inferiores, necrose vascular, morte da planta.</p>
+      <p><strong>Solução e prevenção:</strong> Rotação de culturas, cultivares resistentes, equilíbrio nutricional, desinfecção de implementos.</p>
+    </div>
+
+    <!-- Doença 7 -->
+    <div class="doenca">
+      <img src="imagens/podridão-raiz-feijao.jpg" alt="Podridão radicular">
+      <h3>Podridão radicular (<i>Rhizoctonia solani</i>)</h3>
+      <p><strong>Por que acontece:</strong> Solos mal drenados, alta umidade, ferimentos nas plantas.</p>
+      <p><strong>O que é:</strong> Doença do colo e raízes que prejudica absorção de água e nutrientes.</p>
+      <p><strong>Sintomas:</strong> Lesões marrons ou negras no colo, podridão das raízes, murcha, morte súbita.</p>
+      <p><strong>Solução e prevenção:</strong> Sementes sadias, manejo do solo, evitar irrigação excessiva, fungicidas específicos.</p>
+    </div>
+
+    <a href="index.html" style="margin-top:20px; display:inline-block;">⬅ Voltar</a>
+  </div>
+</body>
+</html>

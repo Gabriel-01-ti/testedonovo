@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Diagnóstico Agrícola</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f1f8f4;
+      margin: 0;
+      padding: 20px;
+      background-image: url(imga.png);
+    }
+
+    .container {
+      width: 98%;
+      margin: auto;
+      text-align: center;
+    }
+
+    h1 {
+      margin-bottom: 20px;
+      color: #2e7d32;
+    }
+
+    .descricao {
+      background: linear-gradient(90deg, #a8e6cf, #dcedc1);
+      padding: 20px;
+      border-radius: 10px;
+      margin-bottom: 25px;
+      font-size: 16px;
+      color: #333;
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    .descricao img {
+      width: 40px;
+      height: 40px;
+    }
+
+    .descricao p {
+      margin: 0;
+      text-align: left;
+    }
+
+    .cultura-lista {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .cultura-card {
+      background: #fff;
+      border-radius: 10px;
+      padding: 15px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    .cultura-card h2 {
+      margin: 10px 0;
+      font-size: 18px;
+    }
+
+    .cultura-card button {
+      background: #2e7d32;
+      color: #fff;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 8px;
+      cursor: pointer;
+      margin-top: 10px;
+      transition: background 0.3s;
+    }
+
+    .cultura-card button:hover {
+      background: #1b5e20;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>🌱 Diagnóstico de Plantas</h1>
+
+    <div class="descricao">
+      <img src="https://cdn-icons-png.flaticon.com/512/2910/2910765.png" alt="Ícone de explicação">
+      <p><strong>Como funciona nosso site:</strong> Você pode clicar em qualquer botão <strong>"Ver pragas/doenças"</strong> para acessar informações detalhadas sobre a cultura selecionada, incluindo imagens, sintomas e formas de controle.</p>
+    </div>
+
+    <div class="cultura-lista">
+      <div class="cultura-card">
+        <h2>Milho 🌽</h2>
+        <button onclick="abrirPagina('milho.html')">Ver pragas/doenças</button>
+      </div>
+
+      <div class="cultura-card">
+        <h2>Soja 🌿</h2>
+        <button onclick="abrirPagina('soja.html')">Ver pragas/doenças</button>
+      </div>
+
+      <div class="cultura-card">
+        <h2>Trigo 🌾</h2>
+        <button onclick="abrirPagina('trigo.html')">Ver pragas/doenças</button>
+      </div>
+
+      <div class="cultura-card">
+        <h2>Feijão 🫘</h2>
+        <button onclick="abrirPagina('feijao.html')">Ver pragas/doenças</button>
+      </div>
+
+      <div class="cultura-card">
+        <h2>Aveia 🌱</h2>
+        <button onclick="abrirPagina('aveia.html')">Ver pragas/doenças</button>
+      </div>
+
+      <div class="cultura-card">
+        <h2>Laranja / Bergamota 🍊</h2>
+        <button onclick="abrirPagina('laranja.html')">Ver pragas/doenças</button>
+      </div>
+
+      <div class="cultura-card">
+        <h2>Batata 🥔</h2>
+        <button onclick="abrirPagina('batata.html')">Ver pragas/doenças</button>
+      </div>
+
+      <div class="cultura-card">
+        <h2>Repolho / Alface 🥬</h2>
+        <button onclick="abrirPagina('repolho.html')">Ver pragas/doenças</button>
+      </div>
+
+      <div class="cultura-card">
+        <h2>Uva 🍇</h2>
+        <button onclick="abrirPagina('uva.html')">Ver pragas/doenças</button>
+      </div>
+
+      <div class="cultura-card">
+        <h2>Tabaco 🍃</h2>
+        <button onclick="abrirPagina('tabaco.html')">Ver pragas/doenças</button>
+      </div>
+
+      <div class="cultura-card">
+        <h2>Arroz 🍚</h2>
+        <button onclick="abrirPagina('arroz.html')">Ver pragas/doenças</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function abrirPagina(pagina) {
+      if (pagina) {
+        window.location.href = pagina; 
+      }
+    }
+  </script>
+</body>
+</html>
